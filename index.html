@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admiral Casino Night Resort - Privacy Policy &amp; Support</title>
+<meta name="description" content="Privacy policy and support for the Night Resort iOS game. No accounts, no tracking, everything stays on your device.">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<style>
+  :root{
+    --navy:#071330; --deep:#0b1d4a; --panel:rgba(18,38,92,.55); --line:rgba(140,170,255,.18);
+    --gold:#f6c94e; --gold2:#e0a52b; --ink:#eef2ff; --mute:#a9b6dc;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+    color:var(--ink);
+    background:radial-gradient(1200px 700px at 75% -10%,#1f3f9a 0%,transparent 60%),
+               radial-gradient(900px 600px at -10% 30%,#122a6b 0%,transparent 55%),
+               linear-gradient(180deg,var(--deep),var(--navy) 60%);
+    background-attachment:fixed; min-height:100vh;
+  }
+  a{color:var(--gold)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+      background:rgba(7,19,48,.6);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:12px;height:60px}
+  nav img{width:34px;height:34px;border-radius:9px}
+  nav b{font-size:15px;letter-spacing:.06em}
+  nav .links{margin-left:auto;display:flex;gap:20px;font-size:14px}
+  nav .links a{color:var(--mute);text-decoration:none}
+  nav .links a:hover{color:var(--ink)}
+
+  header{padding:80px 0 40px;text-align:center;position:relative}
+  .moon{width:110px;height:110px;border-radius:50%;margin:0 auto 26px;
+        background:radial-gradient(circle at 40% 38%,#fff6d6,#f3d98f 55%,#caa75a);
+        box-shadow:0 0 60px 18px rgba(246,201,78,.25)}
+  .eyebrow{font-size:12px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase}
+  h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:12px 0 16px;font-weight:800;letter-spacing:-.01em}
+  h1 span{background:linear-gradient(90deg,var(--gold),#ffe9a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{max-width:620px;margin:0 auto;color:var(--mute);font-size:18px}
+  .pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+  .pill{border:1px solid var(--line);background:var(--panel);padding:8px 14px;border-radius:999px;font-size:14px}
+  .pill i{font-style:normal;color:var(--gold);margin-right:6px}
+
+  .shots{display:flex;gap:18px;overflow-x:auto;padding:30px 4px 40px;scroll-snap-type:x mandatory}
+  .shots img{flex:0 0 auto;width:220px;border-radius:26px;scroll-snap-align:center;
+             box-shadow:0 20px 50px rgba(0,0,0,.45);border:1px solid var(--line)}
+
+  section{padding:30px 0}
+  h2{font-size:28px;margin-bottom:8px}
+  .sub{color:var(--mute);margin-bottom:24px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px 30px;margin-bottom:18px}
+  .card h3{font-size:18px;margin-bottom:8px;color:var(--gold)}
+  .card p+p,.card ul+p,.card p+ul{margin-top:10px}
+  .card ul{padding-left:20px}
+  .card li{margin:6px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:22px}
+  .tile{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .tile .n{font-size:26px}
+  .tile b{display:block;margin:6px 0 4px}
+  .tile p{color:var(--mute);font-size:14px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mute);font-weight:600;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+  .contact{text-align:center;padding:40px 30px}
+  .btn{display:inline-block;margin-top:16px;padding:14px 26px;border-radius:14px;font-weight:700;
+       color:#1b1300;text-decoration:none;background:linear-gradient(180deg,var(--gold),var(--gold2));
+       box-shadow:0 10px 30px rgba(246,201,78,.3)}
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  details:last-child{border-bottom:0}
+  summary{cursor:pointer;font-weight:600;list-style:none}
+  summary::after{content:"+";float:right;color:var(--gold)}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--mute);margin-top:8px}
+  footer{padding:40px 0 60px;text-align:center;color:var(--mute);font-size:13px}
+  @media (max-width:600px){nav .links{display:none}.card{padding:22px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <img src="assets/icon.png" alt="">
+    <b>NIGHT RESORT</b>
+    <div class="links">
+      <a href="#privacy">Privacy</a>
+      <a href="#support">Support</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="eyebrow">Resort management game for iPhone</div>
+    <h1>Your island resort.<br><span>Your data stays home.</span></h1>
+    <p class="lead">Build hotels, hire staff, discover artifacts and grow Grand Lagoon from a quiet pier into the brightest resort on the coast. No account, no ads, no tracking.</p>
+    <div class="pills">
+      <div class="pill"><i>●</i>Works fully offline</div>
+      <div class="pill"><i>●</i>No sign-up</div>
+      <div class="pill"><i>●</i>No analytics or ads</div>
+      <div class="pill"><i>●</i>Saved only on your device</div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="shots" aria-label="App screenshots">
+    <img src="assets/profile.jpg" alt="Director profile screen">
+    <img src="assets/staff.jpg" alt="Staff hiring screen">
+    <img src="assets/artifact.jpg" alt="Artifact discovered screen">
+    <img src="assets/achievements.jpg" alt="Achievements screen">
+  </div>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="sub">Last updated: December 22, 2026</p>
+
+    <div class="grid">
+      <div class="tile"><div class="n">🔒</div><b>We collect nothing</b><p>The developer receives no personal data from the app at all.</p></div>
+      <div class="tile"><div class="n">📱</div><b>On-device only</b><p>Your progress and profile photo never leave your iPhone.</p></div>
+      <div class="tile"><div class="n">🚫</div><b>No tracking</b><p>No analytics, advertising, or third-party SDKs.</p></div>
+    </div>
+
+    <div class="card">
+      <h3>1. Who we are</h3>
+      <p>This policy covers the Night Resort mobile game (the “App”) for iOS. The App is made by an independent developer. If you have questions, write to <a href="mailto:nozatenry94@icloud.com">nozatenry94@icloud.com</a>.</p>
+    </div>
+
+    <div class="card">
+      <h3>2. Information the App stores</h3>
+      <p>The App does not create accounts and does not send data to any server. It keeps the following only in its private storage on your device:</p>
+      <table>
+        <tr><th>Data</th><th>Why</th><th>Where</th></tr>
+        <tr><td>Game progress (buildings, staff, money, levels, achievements, settings)</td><td>So you can continue where you left off</td><td>On your device</td></tr>
+        <tr><td>Director name you type</td><td>Shown on your profile</td><td>On your device</td></tr>
+        <tr><td>Profile photo you choose (optional)</td><td>Shown as your director avatar; resized before saving</td><td>On your device</td></tr>
+      </table>
+      <p>None of this is shared with the developer or anyone else.</p>
+    </div>
+
+    <div class="card">
+      <h3>3. Camera and Photo Library</h3>
+      <p>The App asks for camera or photo library access only when you choose to set a profile photo. The selected or captured image is used only as your in-game avatar and is stored on your device. The App never uploads photos, and never reads your library beyond the image you pick. You can change or revoke access at any time in iOS Settings → Privacy &amp; Security.</p>
+    </div>
+
+    <div class="card">
+      <h3>4. What we don’t do</h3>
+      <ul>
+        <li>No account registration or login.</li>
+        <li>No analytics, crash-reporting, or advertising SDKs.</li>
+        <li>No tracking across apps or websites, and no advertising identifier use.</li>
+        <li>No location, contacts, microphone, or health data.</li>
+        <li>No selling or sharing of any data.</li>
+        <li>No real-money gambling and no in-app purchases; in-game coins have no real-world value.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>5. Apple services</h3>
+      <p>Downloads and updates are handled by Apple through the App Store. If you have enabled sharing of crash data with developers in iOS settings, Apple may provide anonymous crash reports. These are governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple’s Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h3>6. Keeping and deleting your data</h3>
+      <p>Your data remains on your device until you delete it. You can remove your profile photo inside the App, reset progress from settings, or delete the App to erase everything it stored. If you use iCloud or device backups, copies may be included in those backups under Apple’s terms.</p>
+    </div>
+
+    <div class="card">
+      <h3>7. Children</h3>
+      <p>The App does not knowingly collect personal information from anyone, including children under 13. Because no data leaves the device, nothing is collected for any age group.</p>
+    </div>
+
+    <div class="card">
+      <h3>8. Your rights</h3>
+      <p>Depending on where you live (for example under the GDPR or CCPA), you may have rights to access, correct, or delete personal data. Since the developer holds no personal data about you, there is nothing to export or erase on our side — all data is under your control on your device. You are welcome to contact us with any request.</p>
+    </div>
+
+    <div class="card">
+      <h3>9. Changes to this policy</h3>
+      <p>If the App changes how it handles data, this page will be updated and the date above revised before the change takes effect.</p>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p class="sub">Quick answers to common questions.</p>
+    <div class="card">
+      <details><summary>Where is my progress saved?</summary><p>On your iPhone only. It is saved automatically as you play.</p></details>
+      <details><summary>I got a new phone — can I move my resort?</summary><p>Restoring your new iPhone from an iCloud or computer backup of the old one brings your App data with it.</p></details>
+      <details><summary>How do I change my profile photo?</summary><p>Open Director Profile and tap the camera badge on your avatar. You can take a new photo or pick one from your library.</p></details>
+      <details><summary>I denied camera or photo access by mistake.</summary><p>Go to iOS Settings → Night Resort and turn Camera or Photos back on.</p></details>
+      <details><summary>How do I start over?</summary><p>Use the reset option in the game settings, or delete and reinstall the App.</p></details>
+      <details><summary>Is this a gambling app?</summary><p>No. It’s a resort-building simulation. There is no betting, no real money, and no prizes.</p></details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card contact">
+      <h2>Contact us</h2>
+      <p class="sub" style="margin-bottom:0">Questions, bug reports or privacy requests — we usually reply within a few days.</p>
+      <a class="btn" href="mailto:nozatenry94@icloud.com?subject=Night%20Resort%20Support">nozatenry94@icloud.com</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  © 2026 Night Resort. All rights reserved.
+</footer>
+</body>
+</html>
